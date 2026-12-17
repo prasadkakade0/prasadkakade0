@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Prasad Kakade 👋
 
-<!--
-**prasadkakade0/prasadkakade0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science Engineer** building practical projects with Python, computer vision, and web technologies.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [AIR-GURUJI-TASKS](https://github.com/prasadkakade0/AIR-GURUJI-TASKS) — Face detection with Python and OpenCV using a Haar Cascade Classifier.
+- [Attendence-system-project-](https://github.com/prasadkakade0/Attendence-system-project-) — A browser based student attendance app built with HTML, CSS, and JavaScript.
+
+## Technologies
+
+`Python` · `OpenCV` · `HTML` · `CSS` · `JavaScript`
+
+## GitHub
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prasadkakade0&show_icons=true&hide_border=true)](https://github.com/prasadkakade0)
+
+---
+
+I’m interested in building useful software, learning new technologies, and improving my projects one step at a time.
